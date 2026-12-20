@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap');
+
+:root {
+    --violeta: #8f1d7c;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(to bottom, #0d0d12, #1c1020);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.artistas-populares {
+    background-color: #12121a;
+    padding:30px;
+}
+
+.genero {
+    background-color:#1c1c27;
+    border-radius: 15px;
+    border: 1px solid #2b2b3a;
+    padding:30px;
+    width: 200px;
+    height: 200px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    font-size: 26px;
+    cursor: pointer;
+    display:flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.generos-musicales {
+    margin-top: 25px;
+    background-color: #12121a;
+    padding:25px; 
+}
+
+.contenedor-generos {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items:center;
+    flex-wrap: wrap;
+}
+
+.genero:hover {
+    background-color: var(--violeta);
+    transform: translateY(-5px);
+}
+
+.genero:active {
+    transform: scale(0.95)
+}
+
+.genero h3 {
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    color: white; 
+}
+
+.genero p {
+    line-height: 1.5;
+    font-size: 12px;
+    color: rgb(199, 168, 168);
+}
+
+input {
+    transition: 0.5s;
+    background-color: rgb(61, 3, 61);
+}
+
+input:focus {
+    
+    outline: 1px solid var(--violeta);
+    box-shadow: 0 0 20px 2px rgba(143, 29, 124, 0.8);
+    background-color: #1c1c27;
+}
+
+.encabezado {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #12121a;
+    border-bottom: 7px solid var(--violeta);
+    height: 100px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.encabezado input {
+    border: 1px solid var(--violeta);
+    padding: 5px;
+    border-radius: 5px;
+    width: 300px;
+    max-width:400px;
+    flex-shrink: 0;
+    justify-self: end;
+    color: white;
+}
+
+.encabezado h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--violeta);
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.encabezado input::placeholder{
+    color: #b5a0b5;
+}
+
+.nuevos-lanzamientos {
+    padding: 30px;
+    margin-bottom: 25px;
+    background-color: #12121a;
+}
+
+.lanzamiento {
+    background-color: #1c1c27;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 20px rgba(143, 29, 124, 0.15);
+    cursor: pointer;
+}
+
+.lanzamiento img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.lanzamiento:hover {
+    transform: translateY(-5px);
+    background-color: var(--violeta);
+    box-shadow: 0 4px 50px rgba(0, 0, 0, 0.9 );
+}
+
+.contenedor-nuevos {
+    display: flex;
+    gap: 30px 40px;
+    flex-wrap: wrap ;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.artista {
+    padding: 30px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.contenedor-artistas {
+    display: flex;
+    gap: 5px;
+    justify-content: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.artista img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 100px;
+    transition: 0.3s;
+}
+.artista:hover img {
+    box-shadow: 0 0 20px 2px rgba(168, 148, 165, 0.7);
+}
+
+.contenedor-artistas::-webkit-scrollbar {
+    height: 6px;
+}
+
+.contenedor-artistas::-webkit-scrollbar-thumb {
+    background-color: var(--violeta);
+    border-radius: 10px;
+}
+
+.artista h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 15px 0 0;
+    overflow-wrap: break-word;
+}
+
+.artista p {
+    font-size: 12px;
+    color: #b5a0b5;
+    text-align: center;
+}
+
+
+.pie-pagina {
+    background-color: #12121a;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+    border-top: 2px solid var(--violeta);
+}
+
+.pie-pagina p {
+    color: #b5a0b5;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+.redes-sociales {
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    color: #b5a0b5;
+}
+
+.redes-sociales span {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.redes-sociales span:hover {
+    color: var(--violeta);
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+    justify-self: center;
+
+}
+
+.navegacion a {
+    color: #b5a0b5;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.navegacion a:hover {
+    color: var(--violeta);
+}
+
+h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #b5a0b5;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.genero p,
+.artista p {
+    margin-bottom: 0;
+}
+
+.acciones-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.acceso-login {
+    color: white;
+    background-color: var(--violeta);
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.acceso-login:hover {
+    background-color: #a52b91;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+
+    .encabezado {
+        grid-template-columns: 1fr;
+        height: auto;
+        position: static;
+    }
+
+    .encabezado input {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .encabezado h1 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .navegacion {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .acciones-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .redes-sociales {
+        justify-content: center;
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+
+    
+}
